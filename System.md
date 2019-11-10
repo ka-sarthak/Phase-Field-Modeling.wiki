@@ -9,4 +9,4 @@ The theortical phase diagram of our system is given below. We have used _regular
 
 
 The initial condition of the system is given below. A round precipitate is placed in the middle of 512x512 system. 
-![](https://user-images.githubusercontent.com/57119427/68545094-a182ea80-03ef-11ea-8f6b-19ac8aa6ae2d.jpeg)
+![](https://user-images.githubusercontent.com/57119427/68545113-de4ee180-03ef-11ea-8429-c8da1f72590a.jpeg)
