@@ -1,0 +1,1 @@
+Sarthak Kapoor is a Metallurgical and Materials Engineering undergrad at National Institute of Technology, Warangal. His interests lie in modeling physical phenomena, assistive technology, rapid prototyping and running.
