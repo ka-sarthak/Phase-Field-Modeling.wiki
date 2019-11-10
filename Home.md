@@ -1,0 +1,1 @@
+Phase field modeling treats interfaces as a smooth transition from one state to another. 
