@@ -3,14 +3,8 @@ We are using Cahn-Hilliard model where different energy contributions are repres
 
 (model equation)
 
-Using regular solution model for bulk energy, following equations can be derived using semi-implicit finite difference scheme. The equations represent composition at next time step, taking current composition as input. 
-
-(equations)
-
-Here, elasticity hasn't been incorporated yet. The code for the solving the same is available here. (link)
-
 # Adding elasticity
-Next step is to incorporate coherency stresses modeled as per Khachaturyan's elasticity theory. System is assumed to be elastically homogenous, i.e. the modulus of elasticity is same for the two phases.
+System is assumed to be elastically homogenous, i.e. the modulus of elasticity is same for the two phases.
 
 The algorithm followed is (at each time step):
 * Solve for mechanical equilibrium where displacements has an ultimate dependence on composition
@@ -18,6 +12,6 @@ The algorithm followed is (at each time step):
 * Determine elastic energy
 * Put elastic energy in the evolution equations and solve
 
-(new evolution equations)
+Using regular solution model for bulk energy, following equations can be derived using semi-implicit finite difference scheme. The equations represent composition at next time step, taking current composition as input. 
 
-The code for temporal evolution of microstructure with incorporation of elasticity is available here. (link)  
+(equations)
